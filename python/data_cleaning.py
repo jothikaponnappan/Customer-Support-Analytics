@@ -4,7 +4,7 @@ import mysql.connector
 conn = mysql.connector.connect(
     host="localhost",
     user="root",
-    password="Welcome@aspire123",
+    password="your_password",
     database="support_analytics"
 )
 
